@@ -6,7 +6,8 @@ Bu günlükte yeni öğrendiğim kavramları kısa notlar, örnekler ve kaynakla
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
-| 16.12.2026 | Matris işlemleri ve özel matrisler | [matrisler/matris-islemleri.md](matrisler/matris-islemleri.md) |
+| 18.12.2026 | Diziler ve temel işlemler | [diziler/diziler.md](diziler/diziler.md) |
+
 
 
 
