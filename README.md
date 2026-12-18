@@ -14,3 +14,6 @@ Bu günlükte yeni öğrendiğim kavramları kısa notlar, örnekler ve kaynakla
 
 
 
+
+
+
